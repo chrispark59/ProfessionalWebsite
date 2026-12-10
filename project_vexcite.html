@@ -32,7 +32,7 @@
         <div class="project-content-wrapper">
             <div class="project-description">
                 <h2 class="project-content-title">Vexcite Bikes</h2>
-                <p class="project-content-text">Ongoing project. I'm working with Vexcite, a luxury electric bike company focused on rider experience, to develop high-fidelity product renders and a real-time vehicle HMI in Unreal Engine. The HMI is designed around two modes. Riding mode is clean, minimal and glanceable, so the rider's attention stays on the road. Stationary mode, while parked or charging, is where the experience opens up: a live 3D digital twin of the bike and personalized display themes.</p>
+                <p class="project-content-text">Ongoing project. I'm working with Vexcite, a luxury electric bike company focused on rider experience, on high-fidelity product visualization and a real-time configurator. The pipeline starts from the bike's STEP CAD file, which I retopologize and prepare in Blender, then optimize for Unreal Engine. Close-up renders are done in Blender with PBR materials, while environment shots are rendered in Unreal. The configurator runs on Blueprints, with an ESP32 feeding live hardware input into the scene.</p>
             </div>
             <div class="project-services">
                 <h3 class="services-title">Skills</h3>
@@ -42,6 +42,8 @@
                     <li>Product Rendering</li>
                     <li>Real-time Rendering</li>
                     <li>Digital Twins</li>
+                    <li>Blueprints</li>
+                    <li>PBR Materials</li>
                 </ul>
             </div>
         </div>
@@ -59,6 +61,22 @@
         <div class="project-image-container">
             <img loading="lazy" src="websiteImages/vexciterender2.png" alt="Vexcite Render 2" class="project-full-image">
             <img loading="lazy" src="websiteImages/vexciterender3.png" alt="Vexcite Render 3" class="project-full-image">
+        </div>
+    </section>
+    <section class="project-content-section project-snap-section">
+        <div class="project-content-wrapper project-content-single">
+            <div class="project-description">
+                <h2 class="project-content-title">Unreal Engine Vehicle Configurator</h2>
+                <p class="project-content-text">Starting from the same CAD-derived model, I optimized the bike for real-time use and brought it into Unreal Engine. I rebuilt its PBR materials in engine and built the configurator in Blueprints, so the paint changes live from on-screen controls. The bike sits in a garage showroom I modeled and dressed with Quixel assets, lit entirely in real time. An ESP32 with a physical button also feeds into Unreal, standing in for live signals from the vehicle.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-video-section project-snap-section">
+        <div class="project-video-background">
+            <video controls preload="metadata" playsinline class="project-video">
+                <source src="websiteVideos/vehicleConfigurator.mp4" type="video/mp4">
+            </video>
         </div>
     </section>
     <script src="script.js?v=9"></script>
